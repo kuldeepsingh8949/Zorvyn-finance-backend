@@ -36,3 +36,6 @@ Interactive API documentation is automatically generated using FastAPI (Swagger 
 
 Open the following URL in your browser after running the server:
 http://127.0.0.1:8000/docs
+
+/Users/mac/Developer/Zorvyn-finance-backend/Screenshot 2026-04-05 at 1.29.31 PM.png
+/Users/mac/Developer/Zorvyn-finance-backend/Screenshot 2026-04-05 at 1.29.41 PM.png
